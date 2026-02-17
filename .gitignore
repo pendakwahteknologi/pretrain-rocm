@@ -1,0 +1,19 @@
+# Generated data artifacts
+data/clean_text.txt
+data/train.txt
+data/val.txt
+
+# Model artifacts
+models/
+
+# Runtime outputs
+results/
+
+# Python cache
+__pycache__/
+*.py[cod]
+scripts/__pycache__/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

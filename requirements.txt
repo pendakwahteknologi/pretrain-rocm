@@ -1,0 +1,6 @@
+# Pre-Training Requirements (installed in Docker)
+# Docker image: rocm/pytorch:rocm7.2_ubuntu24.04_py3.12_pytorch_release_2.9.1
+# Includes: PyTorch 2.9.1+rocm7.2, Python 3.12
+
+# No additional requirements - base PyTorch is sufficient
+# Everything else is in Python standard library
